@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vincitore — Дизайн костюмов для художественной гимнастики</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Vincitore</a>
+      <nav class="nav">
+        <a href="#portfolio">Работы</a>
+        <a href="#about">О бренде</a>
+        <a href="#process">Этапы</a>
+        <a href="#contact" class="btn-outline">Обсудить эскиз</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <span class="eyebrow">Художественная и эстетическая гимнастика</span>
+          <h1 class="hero__title">Костюмы, в которых <em>рождается</em> образ на ковре</h1>
+          <p class="hero__subtitle">
+            Индивидуальный пошив купальников и комбинезонов под музыку, характер программы и правила FIG. От первого эскиза до последней стразы.
+          </p>
+          <div class="hero__actions">
+            <a href="#contact" class="btn-primary">Заказать пошив</a>
+            <a href="#portfolio" class="btn-link">Смотреть коллекцию</a>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <img src="img/hero.jpg" alt="Гимнастический костюм ручной работы" />
+          <div class="hero__badge">
+            <span>Ручная роспись и инкрустация</span>
+            <strong>Пошив по меркам и дистанционно</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- НОВАЯ СЕКЦИЯ: Большой интерактивный 360-обзор -->
+    <section class="section" id="interactive">
+      <div class="container">
+        <div class="section__header reveal">
+          <div>
+            <span class="eyebrow">Интерактивный обзор</span>
+            <h2 class="section__title">Рассмотрите каждую деталь</h2>
+          </div>
+          <p class="section__desc">
+            Потяните мышью (или свайпните на телефоне), чтобы рассмотреть костюм со всех сторон.
+          </p>
+        </div>
+        
+        <div class="spin-viewer-wrapper reveal">
+          <!-- Вьюер для главного костюма -->
+          <div class="spin-viewer" data-frames-dir="img/frames/main/" tabindex="0" aria-label="Просмотр костюма"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ГАЛЕРЕЯ С ИНТЕРАКТИВНЫМИ КАРТОЧКАМИ -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section__header reveal">
+          <div>
+            <span class="eyebrow">Избранное портфолио</span>
+            <h2 class="section__title">Создано для выступлений</h2>
+          </div>
+          <p class="section__desc">
+            Каждый костюм разрабатывается в единственном экземпляре с учётом освещения арены и пластики спортсменки.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist">
+          <button class="filter-btn active" data-filter="all">Все работы</button>
+          <button class="filter-btn" data-filter="solo">Индивидуальные</button>
+          <button class="filter-btn" data-filter="group">Групповые</button>
+          <button class="filter-btn" data-filter="acro">Акробатика и эстетика</button>
+        </div>
+
+        <div class="gallery">
+          <article class="card reveal" data-category="solo">
+            <div class="card__img">
+              <!-- Вьюер для первой работы -->
+              <div class="spin-viewer" data-frames-dir="img/frames/work-1/" tabindex="0" aria-label="Образ Белый силуэт"></div>
+            </div>
+            <div class="card__meta">
+              <h3 class="card__title">«Белый силуэт»</h3>
+              <span class="card__tag">Индивидуальный · Сетка, аэрография</span>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="group">
+            <div class="card__img">
+              <!-- Вьюер для второй работы -->
+              <div class="spin-viewer" data-frames-dir="img/frames/work-2/" tabindex="0" aria-label="Комплект Терракота"></div>
+            </div>
+            <div class="card__meta">
+              <h3 class="card__title">Комплект «Терракота»</h3>
+              <span class="card__tag">Групповое · 6 костюмов</span>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="acro">
+            <div class="card__img">
+              <!-- Вьюер для третьей работы -->
+              <div class="spin-viewer" data-frames-dir="img/frames/work-3/" tabindex="0" aria-label="Комбинезон Ноктюрн"></div>
+            </div>
+            <div class="card__meta">
+              <h3 class="card__title">Комбинезон «Ноктюрн»</h3>
+              <span class="card__tag">Эстетическая гимнастика</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about__grid">
+        <div class="about__photo reveal">
+          <img src="img/about.jpg" alt="Ателье Vincitore" loading="lazy" />
+        </div>
+        <div class="reveal">
+          <span class="eyebrow">О бренде</span>
+          <h2 class="section__title" style="margin-bottom: 24px;">Vincitore — точность кроя и чувство сцены</h2>
+          <p style="color: var(--text-secondary); margin-bottom: 16px;">
+            Гимнастический костюм не должен сковывать ни на миллиметр — в прыжке, равновесии или работе с предметом он работает как вторая кожа. Мы проектируем лекала с учётом растяжимости итальянского бифлекса и евросетки, чтобы посадка оставалась безупречной весь сезон.
+          </p>
+          <p style="color: var(--text-secondary);">
+            Работаем со спортсменками и тренерами по всей России и за рубежом: проводим видео-примерки и отправляем готовые изделия с полной страховкой.
+          </p>
+
+          <div class="stats">
+            <div>
+              <div class="stat__num">8+</div>
+              <div class="stat__label">лет в спортивном дизайне</div>
+            </div>
+            <div>
+              <div class="stat__num">240+</div>
+              <div class="stat__label">костюмов на турнирах</div>
+            </div>
+            <div>
+              <div class="stat__num">100%</div>
+              <div class="stat__label">соответствие правилам FIG</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section__header reveal">
+          <div>
+            <span class="eyebrow">Как строится работа</span>
+            <h2 class="section__title">Четыре шага до выхода на ковёр</h2>
+          </div>
+        </div>
+
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step__num">01</div>
+            <h3 class="step__title">Музыка и эскиз</h3>
+            <p class="step__text">Слушаем композицию программы, обсуждаем пожелания тренера и рисуем 2–3 варианта эскиза в цвете.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step__num">02</div>
+            <h3 class="step__title">Мерки и ткани</h3>
+            <p class="step__text">Снимаем мерки очно или по подробной видеоинструкции. Подбираем итальянские ткани и оттенки кристаллов.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step__num">03</div>
+            <h3 class="step__title">Пошив и роспись</h3>
+            <p class="step__text">Собираем основу, проводим промежуточную примерку, выполняем ручную роспись по ткани и аппликации.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step__num">04</div>
+            <h3 class="step__title">Инкрустация</h3>
+            <p class="step__text">Раскладываем стразы с учётом игры света на арене и передаём костюм в фирменном чехле.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact__box reveal">
+          <div>
+            <span class="eyebrow">Запись на пошив</span>
+            <h2 class="section__title" style="margin-bottom: 16px;">Расскажите о вашей программе</h2>
+            <p style="color: var(--text-secondary);">
+              Оставьте контакты или напишите напрямую в мессенджер — сориентируем по ближайшим свободным окнам и стоимости.
+            </p>
+
+            <div class="contact__links">
+              <a href="https://t.me" target="_blank" rel="noopener" class="contact__link">
+                <span>Telegram</span>
+                <span>@vincitore_atelier →</span>
+              </a>
+              <a href="https://wa.me" target="_blank" rel="noopener" class="contact__link">
+                <span>WhatsApp</span>
+                <span>Написать в чат →</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="form" id="orderForm">
+            <div class="field">
+              <label for="name">Ваше имя (родитель / тренер / спортсмен)</label>
+              <input type="text" id="name" name="name" placeholder="Анна" required />
+            </div>
+            <div class="field">
+              <label for="contactInput">Телефон или ник в Telegram</label>
+              <input type="text" id="contactInput" name="contact" placeholder="@username или +7 900 000-00-00" required />
+            </div>
+            <div class="field">
+              <label for="type">Тип костюма</label>
+              <select id="type" name="type">
+                <option value="solo">Индивидуальный купальник</option>
+                <option value="group">Групповой комплект</option>
+                <option value="combo">Комбинезон</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="notes">Дата ближайшего старта и пожелания</label>
+              <textarea id="notes" name="notes" rows="2" placeholder="Например: старт в марте, музыка — классика"></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Отправить заявку</button>
+            <p class="form__status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2026 Vincitore. Дизайн костюмов для гимнастики</span>
+      <span>Индивидуальный пошив · Доставка по всему миру</span>
+    </div>
+  </footer>
+
+</body>
+</html>
